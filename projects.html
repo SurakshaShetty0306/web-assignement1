@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- needed for phones -->
+  <title>Projects | Suraksha Shetty</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">Suraksha</a>
+      <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <h1 class="page-title">Projects</h1>
+    <p class="page-sub">Things I have built</p>
+
+    <section class="card project">
+      <h2>CropVerify</h2>
+      <p><b>AI-Assisted Crop Insurance Claim Verification &amp; Fraud Risk Analysis</b></p>
+      <p>CropVerify is an AI-assisted web application that helps insurance officers verify crop insurance claims. It checks uploaded crop photos, GPS location and field boundaries, and satellite-based vegetation information.</p>
+      <p>It combines these different evidence sources to give a review priority (Low, Medium or High), so officers can find claims that may need more investigation. It does not automatically call a claim fraud. The final decision stays with the officer.</p>
+    </section>
+
+    <section class="card project">
+      <h2>Government Scheme Finder and Funds &amp; Grant Finder</h2>
+      <p>A web app that helps people find government schemes, funds and grants they may be eligible for.</p>
+      <p><b>Domain:</b> Rule-based decision systems, Natural Language Processing (NLP), GovTech and EdTech</p>
+      <p><b>Tools used:</b> Python, Streamlit, Google Gemini API, PyPDF, python-docx, Pytest, HTML/CSS, Git, Gunicorn, Cloud</p>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> Suraksha Shetty. Built with HTML, CSS, JavaScript and jQuery.</footer>
+  <button id="top-btn" aria-label="Back to top">&uarr;</button>
+
+  <!-- jQuery library from a CDN (a free online copy). It must load BEFORE script.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
